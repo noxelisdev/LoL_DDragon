@@ -59,6 +59,7 @@ This list contains patchs from actual season. For all previous patchs of all pre
 
 The date in front of each patch represents the date when the patch was pushed to this repository, not the date when it was released by Riot Games. Here's a list of all patchs of current seasons included in this repository :
 
+- (November 4th, 2026) 16.22.1 / 26.22
 - (October 21st, 2026) 16.21.1 / 26.21
 - (October 7th, 2026) 16.20.1 / 26.20
 - (September 24th, 2026) 16.19.1 / 26.19
